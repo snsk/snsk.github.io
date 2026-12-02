@@ -45,10 +45,18 @@
             <div class="row">
                 <div class="col-lg-8 col-lg-offset-2">
                     <h1 class="fade-in">ABOUT</h1>
-                    <h2 class="fade-in">たとえば、こんなことをやってきました</h2>
                     <p style="color: #ffffff;">Happy Quality Hacking</p>
                 </div>
             </div>
+            <nav class="about-section-nav" aria-label="ABOUTのページ内リンク">
+                <ul>
+                    <li><a href="#community">コミュニティ</a></li>
+                    <li><a href="#talks">講演/寄稿/取材履歴</a></li>
+                    <li><a href="#blog">おすすめブログエントリ</a></li>
+                    <li><a href="#releases">リリース（著作）</a></li>
+                    <li><a href="#products">関わった製品（チームでの役割）</a></li>
+                </ul>
+            </nav>
         </div>
     </div>
 
@@ -57,29 +65,33 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
-                    <h3>コミュニティ</h3>
-                    <p>みんなでワクワクしています。</p>
+                    <h3 id="community" class="about-section-heading">コミュニティ</h3>
                     <p>
                         <i class="fa fa-circle-o"></i> <a href="https://cysec.dendai.ac.jp/faculty/mathuki//">東京電機大学 CySEC（非常勤講師）</a><br/>
                         <i class="fa fa-circle-o"></i> <a href="https://sites.google.com/site/testautomationresearch/">STAR - テスト自動化研究会</a><br/>
                         <i class="fa fa-circle-o"></i> <a href="http://www.jasst.jp/index.html">JaSST Tokyo</a><br/>
+                        <i class="fa fa-circle-o"></i> <a href="https://www.jstqb.jp/about/">JSTQB技術委員</a><br/>
                         <i class="fa fa-circle-o"></i> <a href="https://committee.iso.org/home/jtc1sc7">ISO/IEC JTC1/SC7</a><br/>
-                        <i class="fa fa-circle-o"></i> <a href="http://www.aster.or.jp/business/testtool_wg.html">ASTER ToolWG</a><br/>
                         <i class="fa fa-circle-o"></i> <a href="http://www.w3.org/Style/CSS/members">W3C(css-wg)</a><br/>
                     </p>
                     
-                    <h3>共著/共訳</h3>
-                    <p>かたちになったもの</p>
-                    <p>
-                        <i class="fa fa-circle-o"></i> <a href="http://www.amazon.co.jp/gp/product/B00R48BEEW?btkr=1"> システムテスト自動化 標準ガイド（共訳）</a><br/>
-                        <i class="fa fa-circle-o"></i> <a href="http://www.amazon.co.jp/dp/4798037044"> Androidアプリテスト技法（共著） </a><br/>
-                        <i class="fa fa-circle-o"></i> <a href="http://www.aster.or.jp/business/testtool_wg/pdf/Testtool_beginningGuide_Version1.0.0.pdf"> テストツールまるわかりガイド（共著）</a><br/>
-                        <i class="fa fa-circle-o"></i> <a href="https://jstqb.jp/dl/JSTQB-SyllabusFoundation-MobileSpecialist_Version2019.J01.pdf"> JSTQB Foundation Level Specialist シラバス モバイルアプリケーションテスト担当者（共訳）</a><br/>                
-                    </p>
-                    
-                    <h3>講演/寄稿/取材履歴</h3>
-                    <p>お話/投稿/取材いただきました（一部・順不同）です。</p>
+                    <h3 id="talks" class="about-section-heading">講演/寄稿/取材履歴</h3>
                     <p style="font-size: 0.9em;">
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://jstqb.connpass.com/event/386944/">JSTQB カンファレンス in 2026 Autumn パネル「AI駆動開発が変えるソフトウェアテストの現在地」(モデレーター)</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://jstqb.connpass.com/event/404535/">JSTQB カンファレンス インフォメーションセッション「Specialist シラバス CT-GenAI V1.1」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://aiqm-initiative.cons.aist.go.jp/pdf/member-case-generative-ai-embedded-saas-test-evaluation.pdf">AIQMI「生成AI組み込み型SaaSにおけるテスト評価の実践」(共著)</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/seminar-event/2026/event-20260826.html">AI Agent評価体系構築セミナー「基盤モデル・AIエージェントの品質保証と評価」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/helloqualityworld/media/20260617001/">HQW! ベリサーブ座談会(後編)「AIが進化し続けてもQAエンジニアが残る理由」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/helloqualityworld/media/20260612001/">HQW! ベリサーブ座談会(前編)「生成AIの登場でQAの在り方はどう変わった?」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/seminar-event/2026/event-20260518.html">JaSST'26 Tohoku 基調講演「『AI×QAの羅針盤』と『ハーネスエンジニアリング』で考えるAI駆動開発におけるQAの貢献」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/helloqualityworld/media/20260529001/">HQW! インタビュー「そのAI、信用できますか?」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/news/2026/news-20260414.html">週刊BCN vol.2100 コメント掲載</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.brainpad.co.jp/doors/contents/02_ai_dx_in_business_10/">DOORS 対談「ビジネスを取り巻くAI・DXの現状と未来」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/seminar-event/2026/event-20260320.html">JaSST'26 Tokyo スペシャルトーク「AIと品質保証のこれまでとこれから」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/news/2026/news-20260317-01.html">日刊工業新聞インタビュー「AIとともに/ベリサーブ 生成データ品質保証」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.digiarc.aist.go.jp/event/7th_grand_canvas/">7th Grand Canvas「生成AIとQAの関わりとそれぞれの実践的アプローチ」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/helloqualityworld/media/20260114001/">HQW! 新春対談(後編)「評価を手放したらディストピア」</a><br/>
+                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/helloqualityworld/media/20260107001/">HQW! 新春対談(前編)「AIエージェントを誰が監視するのか」</a><br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.veriserve.co.jp/seminar-event/2025/seminar-20251127-repo.html">生成AI時代のプロダクト品質戦略とは〜QA4AIで実現する信頼性と安全性〜 — 「QA4AIの基本概念と当社の取り組み」</a><br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="https://www.juse.jp/sqip/symposium/detail/tutorial/#tutorial4">ソフトウェア品質シンポジウム2025（SQiP2025） — チュートリアル「未知の脆弱性検出技法：ファジングの基礎～実践まで」</a><br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="https://cedec.cesa.or.jp/2024/session/detail/s666154cedda7d/">「CEDEC 2024」 — 生成AIを活用したゲーム開発効率化</a><br/>
@@ -117,36 +129,37 @@
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="http://jasst.jp/archives/jasst11cedec.html">JaSST11 CEDEC「SoftwareTesting Sa・Ga ～ソフトウェアテスターの苦闘・工夫の歴史を振り返る～」</a><br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="http://www.jasst.jp/archives/jasst10e.html#program">JaSST10 Tokyo魁!!智美塾 ～ 百"家"繚乱！テストメソドロジ進化論！</a><br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="http://blogs.itmedia.co.jp/katabami/2009/09/2009917udx-by-i.htm">ソフトウェアテスト・ミーティング 2009「テストツールを活用して"やる気"を引き出すアプローチ」</a><br/>
+                        （他、企業様向け内部講演等、多数）
                     </p>
 
-                    <h3>おすすめブログエントリ</h3>
-                    <p>ブログエントリの中でオススメをピックアップしました。ご笑覧ください。</p>
+                    <h3 id="blog" class="about-section-heading">おすすめブログエントリ</h3>
                     <p>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="https://note.com/_snsk/n/n16fc4c10099c"> LLM組み込みデータ駆動型のE2E自動テスト</a> <br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="https://note.com/_snsk/n/n4ea3ddf8ad7c"> 「lsコマンド」をテストする</a> <br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="https://note.com/_snsk/n/nbfb1f0cc615b"> チームのテスト自動化がテストピラミッドに沿えているかをどうやって計測するのか</a> <br/>
                     </p>
 
-                    <h3>動画やスライド、掲載記事</h3>
-                    <p>動画やスライド、掲載した記事などを掲載しています。</p>
+                    <h3 id="releases" class="about-section-heading">リリース（著作）</h3>
                     <p>
-                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://docs.google.com/presentation/d/1zz-1Rd34LGfAPisAKkV2Uo4s6NcAxzVJ/edit?usp=sharing&ouid=109917086349660006897&rtpof=true&sd=true"> DevQUT! </a> <br/>
-                        <i class="fa fa-caret-square-o-right"></i> <a target="_blank" href="https://www.dropbox.com/s/c1s9e7plcqyh9t5/ATEC_FES02_6_%E9%96%89%E4%BC%9A%E6%8C%A8%E6%8B%B6.flv"> 第2回Androidテスト祭り閉会挨拶 「"モバイル"コンテキストにおけるソフトウェアテストの課題」 [動画/13min]  </a> <br/>
-                        <i class="fa fa-caret-square-o-right"></i> <a target="_blank" href="http://youtu.be/pIDQ46tSmhY?t=2m18s"> ソフトウェアテストな人同士で合わせておきたい5つの概念 [動画/18min] </a> <br/>
-                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://docs.google.com/presentation/d/1n9uPfJ52YJlOyEPTWnkCN5MWNwHUSZ-9/edit?usp=sharing&ouid=109917086349660006897&rtpof=true&sd=true">品質保証組織デザインのレイヤ構造</a> <br/>
-                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://docs.google.com/presentation/d/1zz-1Rd34LGfAPisAKkV2Uo4s6NcAxzVJ/edit?usp=sharing&ouid=109917086349660006897&rtpof=true&sd=true">テスト自動化知識体系「TABOK」のご紹介</a> <br/>
-                        <i class="fa fa-circle-o"></i> <a target="_blank" href="https://docs.google.com/presentation/d/1G1xnih7TYIkNUfmppcY7RjMrAbMBfPS_/edit?usp=sharing&ouid=109917086349660006897&rtpof=true&sd=true">ソフトウェア品質の概念の遷移と品質モデル/演習付き</a> <br/>
-                        <i class="fa fa-circle-o"></i> <a target="_blank" href="http://juse-sqip.jp/vol14/qualityone_02.html"> Quality One 人材育成 「勉強会のつくりかた」 </a> <br/>
-                        <i class="fa fa-circle-o"></i> <a target="_blank" href="http://wacate.jp/magazine/vol019.html">WACATE-Magazine Vol.19 「これからのWeb技術とテスト」</a> <br/>
-                        <i class="fa fa-circle-o"></i> <a target="_blank" href="http://wacate.jp/magazine/vol046.html">WACATE-Magazine 最終号 「ソフトウェアの品質って何だろう」</a> <br/>
-                    </p>
-
-                    <h3>リリース</h3>
-                    <p>いくつかの成果物</p>
-                    <p>
+                        <i class="fa fa-circle-o"></i> <a href="https://gihyo.jp/book/2026/978-4-297-15614-5">生成AIアプリケーションの評価入門（単著）</a><br/>
+                        <i class="fa fa-circle-o"></i> <a href="http://www.amazon.co.jp/gp/product/B00R48BEEW?btkr=1"> システムテスト自動化 標準ガイド（共訳）</a><br/>
+                        <i class="fa fa-circle-o"></i> <a href="http://www.amazon.co.jp/dp/4798037044"> Androidアプリテスト技法（共著） </a><br/>
+                        <i class="fa fa-circle-o"></i> <a href="http://www.aster.or.jp/business/testtool_wg/pdf/Testtool_beginningGuide_Version1.0.0.pdf"> テストツールまるわかりガイド（共著）</a><br/>
+                        <i class="fa fa-circle-o"></i> <a href="https://jstqb.jp/dl/JSTQB-SyllabusFoundation-MobileSpecialist_Version2019.J01.pdf"> JSTQB Foundation Level Specialist シラバス モバイルアプリケーションテスト担当者（共訳）</a><br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="http://forest.watch.impress.co.jp/article/2004/10/15/ayane.html"> ayane v2.0.4 </a> <br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="https://github.com/snsk/ai_testing_metamorphic"> AI製品のテスト手法：メタモルフィックテスティング </a> <br/>
                         <i class="fa fa-circle-o"></i> <a target="_blank" href="https://github.com/snsk/ls_testing"> lsコマンドのテストをアーキテクチャからテストケース導出まで一通り </a> <br/>
+                    </p>
+
+                    <h3 id="products" class="about-section-heading">関わった製品（チームでの役割）</h3>
+                    <p>
+                        <i class="fa fa-circle-o"></i> 組み込みブラウザ：NetFront Browser3.5（Test Lead）<br/>
+                        <i class="fa fa-circle-o"></i> 組み込みブラウザ：NetFront Browser4.0（QA Manager）<br/>
+                        <i class="fa fa-circle-o"></i> 大手出版社向けストアアプリ（PM/アプリプログラマ）<br/>
+                        <i class="fa fa-circle-o"></i> テスト管理SaaS：QualityForword（企画/初代PO）<br/>
+                        <i class="fa fa-circle-o"></i> テスト技法SaaS：GIHOZ（企画/初期アーキテクチャ）<br/>
+                        <i class="fa fa-circle-o"></i> 探索的テストSaaS：InsighTest（企画/初代PO）<br/>
+                        <i class="fa fa-circle-o"></i> AIゲームテスト：Playable!（企画・プロデュース/初代PO）<br/>
                     </p>
                 </div>
             </div>
@@ -160,18 +173,6 @@
                 <div class="col-lg-8 col-lg-offset-2">
                     <h3 class="section-title">ソフトウェア品質に関するご相談</h3>
                     <p class="section-content">品質、テスト開発、テスト自動化、開発プロセスに関するご相談を、その時に所属している会社として承ります。<br>メール、SNS等からお気軽にどうぞ。</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Community First Section -->
-    <div class="section" style="background: #fff; padding: 50px 0; border-top: 1px solid #e0e0e0;">
-        <div class="container">
-            <div class="row centered">
-                <div class="col-lg-8 col-lg-offset-2">
-                    <h3 class="section-title">COMMUNITY FIRST.</h3>
-                    <p class="section-content">技術に関することはみんなでワイワイするのが好きです。何か興味を引くものがあればお気軽にお声掛けくださいね。</p>
                 </div>
             </div>
         </div>
